@@ -6,6 +6,7 @@
 | toggle | Toggle Power State | none |
 | set_bright | Set Brightness (Percentage) | int(brightness) [str(effect), int(duration)] |
 | get_prop | Get Current Values |  String array |
+| set_power | Set Power / Mode | String (on/off), str(effect), int(duration) [,int(mode)] |
 
 
 ## Properties
@@ -26,4 +27,14 @@
 | sudden | Instant Change | Ignores Duration if specified |
 | smooth | Gradual Shift | Uses duration, lowest value is 30 |
 
+## Modes
+
+| Mode | Description | Notes |
+| ------------- | ------------- |  ------------- |
+| 0 | Normal | Default |
+| 1 | CT Mode | |
+| 2 | RGB Mode | |
+| 3 | HSV Mode | |
+| 4 | CF Mode | Color Flow |
+| 5 | Night Light Mode | Ceiling light only |
 
