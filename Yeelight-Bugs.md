@@ -15,21 +15,30 @@ If the connection is reused and the commands are sent in groups, this will happe
 
 Commands Sent:
 `{"id":1001,"method":"set_rgb","params":[255]}`
+
 `{"id":1002,"method":"set_bright","params":[50]}`
+
 
 Response:
 `{"method":"props","params":{"hue":240,"sat":100,"rgb":255}}`
+
 `{"id":1001,"result":["ok"]}`
+
 
 The response for id 1002 (set_bright) was never received.   
 
 When the connection is reused and more commands are sent...
+
 `{"id":1003,"method":"set_rgb","params":[16760400]}`
+
 `{"id":1004,"method":"set_bright","params":[20]}`
+
 
 Response:
 `{"method":"props","params":{"bright":50}}`
+
 `{"id":1002,"result":["ok"]}`
+
 
 Now we got the response for 1002 but literally nothing for the two commands we just sent.
 
