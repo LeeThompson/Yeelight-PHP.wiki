@@ -1,4 +1,13 @@
-# Yeelight Methods
+# Yeelight API
+
+This is a condensed version of the Yeelight API specification.
+
+*NOTE:* The API supports up to 4 simultaneous TCP connections, any further connect attempt will be rejected. 
+For each connection, there is a command message quota of 60 per minute.
+There is also a total quota of 144 commands per minute (4 × 60 × 60%).
+
+
+## Methods
 
 | Method  | Description | Parameters |
 | ------------- | ------------- |  ------------- |
