@@ -4,6 +4,8 @@
 
 > Parameters: (string)$ip, (int)$port = 55443, (int)$timeout = 30, (int)$delay = 100, (bool)$debug = false, (bool)$reuse = false)
 
+> Creates the object and establishes the initial connection
+
 * ip can also be a dns name, as long as it resolves
 * port defaults to 55443
 * timeout is the network timeout with a default of 30 seconds
@@ -47,17 +49,3 @@
 > Disconnects from the bulb
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-* [[Yeelight API]]
-* [[Yeelight Bugs]]
