@@ -5,6 +5,7 @@
 > Parameters: (string)$ip, (int)$port = 55443, (int)$timeout = 30, (int)$delay = 100, (bool)$debug = false, (bool)$reuse = false)
 
 > Creates the object and establishes the initial connection
+
 > NOTE: Some of this isn't live yet.
 
 * ip can also be a dns name, as long as it resolves
