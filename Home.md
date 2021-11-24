@@ -1,5 +1,5 @@
 ## Yeelight API and Class Documentation
 
-* [[Yeelight Class Documentation]]
+* [[Class Documentation]]
 * [[Yeelight API]]
 * [[Yeelight Bugs]]
