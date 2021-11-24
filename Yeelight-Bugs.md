@@ -13,25 +13,22 @@ The only way to work around this is to:
 
 If the connection is reused and the commands are sent in groups, this will happen:
 
-Commands Sent:
-`{"id":1001,"method":"set_rgb","params":[255]}`
-`{"id":1002,"method":"set_bright","params":[50]}`
+Commands Sent:<br/>
+`{"id":1001,"method":"set_rgb","params":[255]}`<br/>
+`{"id":1002,"method":"set_bright","params":[50]}`<br/>
 
-
-Response:
-`{"method":"props","params":{"hue":240,"sat":100,"rgb":255}}`
-`{"id":1001,"result":["ok"]}`
-
+Response:<br/>
+`{"method":"props","params":{"hue":240,"sat":100,"rgb":255}}`<br/>
+`{"id":1001,"result":["ok"]}`<br/>
 
 The response for id 1002 (set_bright) was never received.   
 
-When the connection is reused and more commands are sent...
-
+When the connection is reused and more commands are sent...<br/>
 `{"id":1003,"method":"set_rgb","params":[16760400]}`<br/>
 `{"id":1004,"method":"set_bright","params":[20]}`<br/>
 
 
-Response:
+Response:<br/>
 `{"method":"props","params":{"bright":50}}`<br/>
 `{"id":1002,"result":["ok"]}`<br/>
 
