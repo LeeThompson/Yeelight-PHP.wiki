@@ -23,7 +23,7 @@ There is also a total quota of 144 commands per minute (4 × 60 × 60%).
 | Property | Description | Ranges |
 | ------------- | ------------- |  ------------- |
 | power | Power State | on/off |
-| bright | Brightness | 1 - 100 |
+| bright | Brightness | 0 - 100 |
 | rgb | Color | DWORD |
 | hue | Color Hue | 0 - 100 |
 | sat | Color Saturation | 0 - 100 |
