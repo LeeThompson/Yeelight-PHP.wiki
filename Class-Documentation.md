@@ -6,8 +6,6 @@
 
 > Creates the object and establishes the initial connection
 
-> NOTE: Some of this isn't live yet.
-
 * ip can also be a dns name, as long as it resolves
 * port defaults to 55443
 * timeout is the network timeout with a default of 30 seconds
