@@ -5,13 +5,15 @@
 > Parameters: (string)$ip, (int)$port = 55443, (int)$timeout = 30, (int)$delay = 100, (bool)$debug = false, (bool)$reuse = false)
 
 > Creates the object and establishes the initial connection
+> NOTE: Some of this isn't live yet.
 
 * ip can also be a dns name, as long as it resolves
 * port defaults to 55443
 * timeout is the network timeout with a default of 30 seconds
 * delay is the amount of time  between each command that is sent to the smartbulb, default is 100.  (It is converted into microseconds.)
 * debug enables the display of debug messages within the class
-* reuse enables the re-use of the connection to the bulb.  If set to false it will disconnect and reconnect between command commits
+* reuse enables the re-use of the connection to the bulb.  If set to false it will disconnect and reconnect between command commits 
+
 
 ## setDelay
 
