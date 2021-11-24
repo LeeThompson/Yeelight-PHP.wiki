@@ -15,6 +15,8 @@
 | power | Power State | on/off |
 | bright | Brightness | 1 - 100 |
 | rgb | Color | DWORD |
+| hue | Color Hue | 0 - 100 |
+| sat | Color Saturation | 0 - 100 |
 
 
 ## Effects
