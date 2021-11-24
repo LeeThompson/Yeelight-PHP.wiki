@@ -1,5 +1,3 @@
-# Yeelight API
-
 This is a condensed version of the Yeelight API specification.
 
 *NOTE:* The API supports up to 4 simultaneous TCP connections, any further connect attempt will be rejected. 
